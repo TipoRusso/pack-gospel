@@ -1,32 +1,27 @@
-import { Card, CardContent, CardHeader } from '@/components/ui/card';
-import { Music4, Clapperboard, BookOpenText, Mic2 } from 'lucide-react';
+import Image from 'next/image';
 
 const features = [
-  { icon: <Music4 className="h-10 w-10 text-primary" />, text: "+10.000 Músicas Gospel" },
-  { icon: <BookOpenText className="h-10 w-10 text-primary" />, text: "Devocionais e Estudos Bíblicos" },
-  { icon: <Clapperboard className="h-10 w-10 text-primary" />, text: "Filmes Cristãos e Documentários" },
-  { icon: <Mic2 className="h-10 w-10 text-primary" />, text: "Instrumentais e Playbacks" },
+  { icon: <Image src="https://colecaogospel.netlify.app/ico-01.png" width={64} height={64} alt="Musicas" />, text: "+10.000 Músicas Gospel" },
+  { icon: <Image src="https://colecaogospel.netlify.app/ico-02.png" width={64} height={64} alt="Devocionais" />, text: "Devocionais e Estudos Bíblicos" },
+  { icon: <Image src="https://colecaogospel.netlify.app/ico-03.png" width={64} height={64} alt="Filmes" />, text: "Filmes Cristãos e Documentários" },
+  { icon: <Image src="https://colecaogospel.netlify.app/ico-04.png" width={64} height={64} alt="Playbacks" />, text: "Instrumentais e Playbacks" },
 ];
 
 export function FeatureList() {
   return (
-    <section className="py-12 lg:py-24 bg-black">
+    <section className="py-12 lg:py-20 bg-white">
       <div className="container mx-auto px-4">
-        <h2 className="text-3xl md:text-4xl font-black font-headline text-center mb-12">
-          Dentro do <span className="text-primary">Pack Gospel</span> você recebe
+        <h2 className="text-3xl md:text-4xl font-bold text-center mb-12">
+            Adquira o Pack Gospel e tenha acesso a:
         </h2>
         <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-8">
           {features.map((feature, index) => (
-            <Card key={index} className="text-center bg-secondary/80 hover:bg-secondary border-2 border-secondary hover:border-primary transition-all duration-300 transform hover:-translate-y-2">
-              <CardHeader>
-                <div className="mx-auto bg-background rounded-full p-4 w-fit">
-                  {feature.icon}
-                </div>
-              </CardHeader>
-              <CardContent>
-                <p className="text-lg font-semibold">{feature.text}</p>
-              </CardContent>
-            </Card>
+            <div key={index} className="text-center">
+              <div className="flex flex-col items-center gap-4 p-0">
+                {feature.icon}
+                <p className="text-lg font-semibold text-gray-700">{feature.text}</p>
+              </div>
+            </div>
           ))}
         </div>
       </div>

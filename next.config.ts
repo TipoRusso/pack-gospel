@@ -16,6 +16,12 @@ const nextConfig: NextConfig = {
         port: '',
         pathname: '/**',
       },
+      {
+        protocol: 'https',
+        hostname: 'colecaogospel.netlify.app',
+        port: '',
+        pathname: '/**',
+      },
     ],
   },
 };
