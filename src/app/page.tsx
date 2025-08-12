@@ -1,6 +1,13 @@
 import { DiscountBanner } from '@/components/landing/discount-banner';
 import { Hero } from '@/components/landing/hero';
 import { RecentPurchase } from '@/components/landing/recent-purchase';
+import { FeatureList } from '@/components/landing/feature-list';
+import { Plans } from '@/components/landing/plans';
+import { Testimonials } from '@/components/landing/testimonials';
+import { Bonuses } from '@/components/landing/bonuses';
+import { Guarantee } from '@/components/landing/guarantee';
+import { ClosingCta } from '@/components/landing/closing-cta';
+import { FeatureBullets } from '@/components/landing/feature-bullets';
 import Image from 'next/image';
 
 export default function Home() {
@@ -20,8 +27,13 @@ export default function Home() {
             />
             <RecentPurchase />
         </div>
-        {/* Placeholder for the rest of the content */}
-        <div className="py-24"></div>
+        <FeatureBullets />
+        <FeatureList />
+        <Plans />
+        <Testimonials />
+        <Bonuses />
+        <Guarantee />
+        <ClosingCta />
       </main>
     </div>
   );
