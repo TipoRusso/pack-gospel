@@ -27,7 +27,7 @@ export function RecentPurchase() {
 
     return (
         <div className={`transition-opacity duration-500 ${visible ? 'opacity-100' : 'opacity-0'}`}>
-            <div className="inline-flex items-center gap-3 bg-accent/90 text-accent-foreground rounded-lg py-3 px-5 -mt-4 ml-4 md:ml-8 shadow-lg">
+            <div className="inline-flex items-center gap-3 bg-accent text-accent-foreground rounded-lg py-3 px-5 -mt-4 ml-4 md:ml-8 shadow-lg">
                 <div className="bg-white/30 rounded-full p-1">
                     <Check className="h-4 w-4 text-white" />
                 </div>

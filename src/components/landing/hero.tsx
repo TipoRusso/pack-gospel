@@ -1,5 +1,4 @@
 import { Button } from '@/components/ui/button';
-import { Music } from 'lucide-react';
 
 export function Hero() {
   return (
@@ -26,7 +25,7 @@ export function Hero() {
               size="lg" 
               className="w-full min-[400px]:w-auto font-bold text-lg py-8 px-10 bg-primary text-primary-foreground hover:bg-primary/90 shadow-[0_8px_20px_hsl(var(--primary)/0.4)] hover:shadow-[0_10px_25px_hsl(var(--primary)/0.5)] transition-shadow"
             >
-              <Music className="mr-2 h-6 w-6" />
+              <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" className="mr-2 h-6 w-6"><path d="M9 18V5l12-2v13"></path><circle cx="6" cy="18" r="3"></circle><circle cx="18" cy="16" r="3"></circle></svg>
               Quero Ouvir Agora a Partir de R$10
             </Button>
           </div>
