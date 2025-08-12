@@ -16,15 +16,22 @@ export default function Home() {
       <DiscountBanner />
       <main className="flex-1">
         <Hero />
-        <div className="container mx-auto px-4 -mt-16 md:-mt-24 relative z-10">
-            <Image 
-                src="https://placehold.co/1200x600.png"
-                width={1200}
-                height={600}
-                alt="Gospel choir singing"
-                className="rounded-xl shadow-2xl"
-                data-ai-hint="gospel choir"
-            />
+        <div className="container mx-auto px-4 -mt-16 md:-mt-24 lg:-mt-32 relative z-10">
+            <div className="relative shadow-2xl rounded-xl overflow-hidden">
+              <Image 
+                  src="https://placehold.co/1200x675.png"
+                  width={1200}
+                  height={675}
+                  alt="Gospel choir singing"
+                  className="rounded-xl w-full"
+                  data-ai-hint="gospel choir"
+              />
+              <div className="absolute inset-0 bg-black/40 flex items-center justify-center">
+                  <button className="bg-white/20 rounded-full p-4 hover:bg-white/30 transition-colors">
+                      <svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 24 24" fill="white" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round" className="ml-1"><polygon points="5 3 19 12 5 21 5 3"></polygon></svg>
+                  </button>
+              </div>
+            </div>
             <RecentPurchase />
         </div>
         <FeatureBullets />

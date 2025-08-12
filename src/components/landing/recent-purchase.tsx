@@ -18,8 +18,8 @@ export function RecentPurchase() {
                 const randomName = names[Math.floor(Math.random() * names.length)];
                 setName(randomName);
                 setVisible(true);
-            }, 500); // fade out duration
-        }, 5000); // 5 seconds
+            }, 500);
+        }, 5000);
 
         return () => clearInterval(interval);
     }, []);
@@ -27,11 +27,10 @@ export function RecentPurchase() {
 
     return (
         <div className={`transition-opacity duration-500 ${visible ? 'opacity-100' : 'opacity-0'}`}>
-            <div className="inline-flex items-center gap-3 bg-accent text-accent-foreground rounded-lg py-3 px-5 -mt-4 ml-4 md:ml-8 shadow-lg">
-                <div className="bg-white/30 rounded-full p-1">
-                    <Check className="h-4 w-4 text-white" />
+            <div className="inline-flex items-center gap-3 bg-secondary rounded-lg py-3 px-5 -mt-4 ml-4 md:ml-8 shadow-lg border border-border">
+                <div className="bg-primary/80 rounded-full p-1.5">
+                    <Check className="h-4 w-4 text-primary-foreground" />
                 </div>
-                <CheckSquare className="h-5 w-5" />
                 <p className="font-bold">{name} acabou de comprar</p>
             </div>
         </div>
