@@ -1,13 +1,7 @@
 import { DiscountBanner } from '@/components/landing/discount-banner';
 import { Hero } from '@/components/landing/hero';
-import { FeatureBullets } from '@/components/landing/feature-bullets';
-import { FeatureList } from '@/components/landing/feature-list';
-import { Bonuses } from '@/components/landing/bonuses';
-import { Testimonials } from '@/components/landing/testimonials';
-import { Plans } from '@/components/landing/plans';
-import { Guarantee } from '@/components/landing/guarantee';
-import { ClosingCta } from '@/components/landing/closing-cta';
-import { Separator } from '@/components/ui/separator';
+import { RecentPurchase } from '@/components/landing/recent-purchase';
+import Image from 'next/image';
 
 export default function Home() {
   return (
@@ -15,21 +9,19 @@ export default function Home() {
       <DiscountBanner />
       <main className="flex-1">
         <Hero />
-        <section className="py-12 lg:py-16">
-          <div className="container mx-auto px-4 text-center">
-            <h2 className="text-2xl md:text-3xl font-bold font-headline text-primary">
-              Louvores que tocam a alma. Onde estiver, quando quiser.
-            </h2>
-          </div>
-        </section>
-        <FeatureBullets />
-        <Separator className="my-8 md:my-12" />
-        <FeatureList />
-        <Bonuses />
-        <Testimonials />
-        <Plans />
-        <Guarantee />
-        <ClosingCta />
+        <div className="container mx-auto px-4 -mt-16 md:-mt-24 relative z-10">
+            <Image 
+                src="https://placehold.co/1200x600.png"
+                width={1200}
+                height={600}
+                alt="Gospel choir singing"
+                className="rounded-xl shadow-2xl"
+                data-ai-hint="gospel choir"
+            />
+            <RecentPurchase />
+        </div>
+        {/* Placeholder for the rest of the content */}
+        <div className="py-24"></div>
       </main>
     </div>
   );
