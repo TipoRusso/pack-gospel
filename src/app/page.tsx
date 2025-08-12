@@ -11,28 +11,28 @@ import Image from 'next/image';
 
 export default function Home() {
   return (
-    <div className="flex flex-col min-h-dvh bg-white text-black">
+    <div className="flex flex-col min-h-dvh bg-black text-white">
       <DiscountBanner />
       <main className="flex-1">
         <Hero />
-        <section className="py-12 lg:py-20 bg-gray-50">
+        <section className="py-12 lg:py-20 bg-white text-black">
           <div className="container mx-auto px-4">
             <div className="grid md:grid-cols-2 gap-8 md:gap-12 items-center">
               <div className="relative shadow-2xl rounded-xl overflow-hidden">
                 <Image 
-                    src="https://placehold.co/600x400.png"
+                    src="https://colecaogospel.netlify.app/video.png"
                     width={600}
                     height={400}
                     alt="Gospel choir singing"
                     className="rounded-xl w-full"
-                    data-ai-hint="gospel choir"
+                    data-ai-hint="gospel choir video"
                 />
               </div>
               <div className="text-center md:text-left">
                 <h2 className="text-3xl font-bold mb-4">
                   "Louvores que tocam a alma. Onde estiver, quando quiser."
                 </h2>
-                <p className="text-muted-foreground mb-6">
+                <p className="text-gray-600 mb-6">
                   Transforme seus momentos de oração, meditação e adoração com o maior acervo de música gospel do Brasil, sempre à mão no seu celular.
                 </p>
                 <FeatureBullets />
