@@ -1,4 +1,5 @@
 import { Button } from '@/components/ui/button';
+import Image from 'next/image';
 
 export function Hero() {
   return (
@@ -6,6 +7,16 @@ export function Hero() {
       <div className="absolute inset-0 bg-[linear-gradient(135deg,_#2e1f59_2%,_#d3a500_100%)] z-0"></div>
       <div className="container relative z-10 px-4 md:px-6">
         <div className="flex flex-col items-center justify-center space-y-6 text-center">
+          <div className="mb-4">
+            <Image
+              src="https://i.imgur.com/svs6Mpq.png"
+              alt="Pack Gospel Logo"
+              width={300}
+              height={150}
+              className="w-48 md:w-64"
+              data-ai-hint="logo"
+            />
+          </div>
           <div className="space-y-4">
             <h1 className="text-4xl font-black tracking-tight sm:text-5xl md:text-6xl lg:text-7xl">
               Ouça Louvores Sem <br />
