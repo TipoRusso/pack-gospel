@@ -15,7 +15,7 @@ export function Guarantee() {
               Você Tem 30 Dias Pra Testar — Ou Seu <br /> Dinheiro de Volta, Sem Perguntas
             </h2>
             <p className="text-base text-gray-600 mb-4">
-              Se em 30 dias você não estiver transformando seus momentos de oração com esse acervo, devolvemos cada centavo. Sem perguntas. Sem burocracia.
+              Se em 1 mês você não estiver transformando seus momentos de oração com esse acervo, devolvemos cada centavo. Sem perguntas. Sem burocracia.
             </p>
             <p className="font-bold text-blue-800">Seu risco é ZERO. Sua bênção está garantida.</p>
           </div>
