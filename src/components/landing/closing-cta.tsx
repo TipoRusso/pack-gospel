@@ -10,12 +10,14 @@ export function ClosingCta() {
             Louvor é alimento para a alma. Desbloqueie agora mesmo o maior acervo de música gospel do país.
           </h2>
           <p className="text-white mb-8">Clique no botão abaixo para garantir seu acesso com desconto:</p>
-          <Button
-            size="lg"
-            className="w-full sm:w-auto font-bold text-base md:text-lg py-6 md:py-8 px-8 md:px-10 bg-[#ca8a04] text-white hover:bg-amber-600 shadow-lg transition-all animate-pulse-glow"
-          >
-            Quero meu Pack Gospel agora
-          </Button>
+          <a href="/#premium-plan">
+            <Button
+              size="lg"
+              className="w-full sm:w-auto font-bold text-base md:text-lg py-6 md:py-8 px-8 md:px-10 bg-[#ca8a04] text-white hover:bg-amber-600 shadow-lg transition-all animate-pulse-glow"
+            >
+              Quero meu Pack Gospel agora
+            </Button>
+          </a>
         </div>
       </section>
       <div className="bg-[#1e293b] text-white py-8">

@@ -24,7 +24,7 @@ export function Plans() {
       <div className="container mx-auto px-4">
         <div className="grid grid-cols-1 lg:grid-cols-2 gap-8 justify-center items-stretch max-w-6xl mx-auto">
           
-          <Card className="flex flex-col justify-between border-4 border-amber-500 bg-white p-0 relative rounded-2xl shadow-[0_0_25px_rgba(202,138,4,0.3)]">
+          <Card id="premium-plan" className="flex flex-col justify-between border-4 border-amber-500 bg-white p-0 relative rounded-2xl shadow-[0_0_25px_rgba(202,138,4,0.3)]">
             <div className="absolute top-0 left-1/2 -translate-x-1/2 -translate-y-1/2 bg-amber-400 text-black font-bold py-2 px-4 rounded-full flex items-center gap-2 text-sm whitespace-nowrap">
                 <Star className="h-4 w-4 text-white fill-white" />
                 MAIS ESCOLHIDO PELOS FIÉIS
