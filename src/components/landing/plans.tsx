@@ -19,24 +19,24 @@ const premiumFeatures = [
 
 export function Plans() {
   return (
-    <section className="py-12 lg:py-24 bg-gradient-to-b from-gray-900 to-black">
+    <section className="py-12 lg:py-24 bg-white text-black">
       <div className="container mx-auto px-4">
-        <h2 className="text-3xl md:text-4xl font-bold text-center mb-4 text-white">
+        <h2 className="text-3xl md:text-4xl font-bold text-center mb-4">
           Escolha o plano perfeito para você
         </h2>
-        <p className="text-center text-gray-400 mb-12 max-w-2xl mx-auto">
+        <p className="text-center text-gray-600 mb-12 max-w-2xl mx-auto">
             Aproveite a oferta especial e garanta seu acesso vitalício ao maior acervo gospel do país com um pagamento único.
         </p>
         <div className="grid grid-cols-1 lg:grid-cols-2 gap-8 justify-center items-start max-w-4xl mx-auto">
           
-          <Card className="shadow-lg flex flex-col justify-between bg-gray-800 border-gray-700 text-white">
+          <Card className="shadow-lg flex flex-col justify-between bg-gray-100 border-gray-200">
             <div>
               <CardHeader>
                 <CardTitle className="font-bold text-2xl">Plano 1</CardTitle>
-                <div className="text-4xl font-black text-amber-400">
+                <div className="text-4xl font-black text-amber-500">
                   R$10
                 </div>
-                <CardDescription className="text-gray-400">Pagamento único</CardDescription>
+                <CardDescription>Pagamento único</CardDescription>
               </CardHeader>
               <CardContent>
                 <ul className="space-y-2">
@@ -52,7 +52,7 @@ export function Plans() {
             </CardFooter>
           </Card>
 
-          <Card className="shadow-2xl border-2 border-amber-400 flex flex-col justify-between relative overflow-hidden bg-gray-800 text-white">
+          <Card className="shadow-2xl border-2 border-amber-400 flex flex-col justify-between relative overflow-hidden bg-gray-100">
             <div className="absolute top-0 -right-1 w-full text-center" aria-hidden="true">
                 <div className="bg-amber-400 text-black font-bold py-2 shadow-lg">
                     O MAIS VENDIDO
@@ -64,17 +64,17 @@ export function Plans() {
                 <div className="flex items-baseline gap-2">
                   <span className="text-2xl font-bold text-gray-500 line-through">De R$97,00</span>
                 </div>
-                <div className="text-5xl font-black text-amber-400">
+                <div className="text-5xl font-black text-amber-500">
                     Por apenas R$27,00
                 </div>
-                <CardDescription className="text-gray-400">Pagamento único, acesso para sempre.</CardDescription>
+                <CardDescription>Pagamento único, acesso para sempre.</CardDescription>
               </CardHeader>
               <CardContent>
                 <ul className="space-y-3">
                   {premiumFeatures.map((feature, i) => (
                     <li key={i} className="flex items-start gap-3">
                       <Check className="h-5 w-5 text-green-500 mt-1 shrink-0" />
-                      <span className={feature.includes("VITALÍCIO") ? 'font-bold text-amber-400' : ''}>{feature}</span>
+                      <span className={feature.includes("VITALÍCIO") ? 'font-bold text-amber-500' : ''}>{feature}</span>
                     </li>
                   ))}
                 </ul>
