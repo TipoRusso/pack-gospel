@@ -40,7 +40,7 @@ export function Bonuses() {
         <div className="max-w-5xl mx-auto text-center">
           <h2 className="text-3xl md:text-4xl font-bold mb-4 bg-text-gradient-gospel bg-clip-text text-transparent">
             <Gift className="inline-block h-8 w-8 mr-2 text-amber-500" />
-            Isso não é tudo! Separamos 4 Bônus Exclusivos inclusos na Oferta Principal
+            Isso não é tudo! Separamos 4 Bônus Exclusivos inclusos no Pack Gospel
           </h2>
           <p className="text-gray-600 mb-12">
             (vão junto com o Pack Gospel, sem custo extra, ou seja, mais bênçãos para você 🙏)
