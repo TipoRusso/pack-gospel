@@ -7,24 +7,28 @@ const sacredBonuses = [
     alt: "Bônus 1",
     title: "Devocional Diário",
     description: "Fortaleça sua fé com 365 mensagens bíblicas para todos os dias do ano.",
+    price: "R$97,00",
   },
   {
     imgSrc: "https://i.imgur.com/4dcmNyV.png",
     alt: "Bônus 2",
     title: "Bíblia em PDF",
     description: "Tenha a Palavra de Deus no seu celular — rápida, prática e offline.",
+    price: "R$37,00",
   },
   {
     imgSrc: "https://i.imgur.com/r8TUMFi.png",
     alt: "Bônus 3",
     title: "Guia de Leitura",
     description: "Plano de leitura simples e poderoso para mergulhar nas Escrituras.",
+    price: "R$27,00",
   },
   {
     imgSrc: "https://i.imgur.com/ayyqBUo.png",
     alt: "Bônus 4",
     title: "Wallpapers + Caderno",
     description: "Leve a fé para sua tela e registre sua caminhada com Deus todos os dias.",
+    price: "R$40,00",
   },
 ];
 
@@ -60,6 +64,9 @@ export function Bonuses() {
                 </div>
                 <h3 className="font-bold text-lg mb-2 text-gray-800">{bonus.title}</h3>
                 <p className="text-gray-600 text-sm flex-grow">{bonus.description}</p>
+                <div className="mt-4 font-bold text-red-600">
+                  <span className="line-through text-gray-500">{bonus.price}</span> HOJE É GRÁTIS!
+                </div>
               </div>
             ))}
           </div>
