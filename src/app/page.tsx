@@ -7,6 +7,7 @@ import { Guarantee } from '@/components/landing/guarantee';
 import { ClosingCta } from '@/components/landing/closing-cta';
 import Image from 'next/image';
 import { FeatureList } from '@/components/landing/feature-list';
+import { Testimonials } from '@/components/landing/testimonials';
 
 export default function Home() {
   return (
@@ -43,6 +44,7 @@ export default function Home() {
         </section>
         <FeatureList />
         <Bonuses />
+        <Testimonials />
         <Plans />
         <Guarantee />
         <ClosingCta />
