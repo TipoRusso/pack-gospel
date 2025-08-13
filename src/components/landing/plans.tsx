@@ -48,7 +48,7 @@ export function Plans() {
                   {premiumFeatures.map((feature, i) => (
                     <li key={i} className="flex items-start gap-3">
                       <Check className="h-5 w-5 text-green-500 mt-1 shrink-0" />
-                      <span className={feature.includes("Tudo do Plano Essencial +") ? 'font-bold' : ''}>{feature}</span>
+                      <span className={feature.includes("Tudo do Plano Essencial +") || feature.includes("Acesso vitalício") ? 'font-bold' : ''}>{feature}</span>
                     </li>
                   ))}
                 </ul>
