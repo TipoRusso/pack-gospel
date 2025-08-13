@@ -4,7 +4,7 @@ import { Headphones, Lock } from 'lucide-react';
 export function ClosingCta() {
   return (
     <>
-      <section className="relative pt-12 lg:pt-24 text-center overflow-hidden">
+      <section className="relative pt-12 lg:pt-24 pb-12 text-center overflow-hidden">
         <div className="absolute inset-0 bg-[linear-gradient(135deg,_#2e1f59_2%,_#d3a500_100%)] z-0"></div>
         <div className="container relative z-10 mx-auto px-4">
           <h2 className="text-2xl md:text-4xl font-bold mb-4 max-w-3xl mx-auto text-white">
