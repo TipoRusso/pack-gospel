@@ -37,7 +37,7 @@ export function Bonuses() {
           <div className="bg-[#fff8e6] p-6 mb-12 rounded-lg shadow-sm border border-yellow-200">
             <h2 className="text-2xl md:text-3xl font-bold text-center mb-4">
               <span className="mr-2">🎁</span>
-              <span className="text-gradient-gospel bg-clip-text text-transparent">
+              <span className="bg-text-gradient-gospel bg-clip-text text-transparent">
                 BÔNUS SAGRADOS DISPONÍVEIS POR TEMPO LIMITADO
               </span>
             </h2>
