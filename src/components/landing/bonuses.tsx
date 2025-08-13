@@ -56,6 +56,7 @@ export function Bonuses() {
                     width={200}
                     height={133}
                     className="rounded-lg w-full max-w-[200px]"
+                    quality={75}
                   />
                 </div>
                 <h3 className="font-bold text-lg mb-2 text-gray-800">{bonus.title}</h3>
@@ -83,9 +84,9 @@ export function Bonuses() {
           </div>
           
           <div className="mt-12 text-center">
-            <p className="text-xl md:text-2xl font-bold bg-text-gradient-gospel bg-clip-text text-transparent px-4">
+            <h2 className="text-3xl md:text-4xl font-bold bg-text-gradient-gospel bg-clip-text text-transparent px-4">
               Veja o que pessoas de todo o Brasil estão dizendo depois de experimentar o pack gospel
-            </p>
+            </h2>
             <ArrowDownCircle className="h-12 w-12 mx-auto mt-4 text-amber-500 animate-bounce" />
           </div>
         </div>
