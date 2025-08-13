@@ -10,7 +10,7 @@ const testimonials = [
 
 export function Testimonials() {
   return (
-    <section className="py-12 lg:py-24 bg-gradient-to-b from-gray-900 to-black">
+    <section className="py-12 lg:py-24 bg-[linear-gradient(135deg,_#000000,_#4a2c0f)]">
       <div className="container mx-auto px-4">
         <h2 className="text-3xl md:text-4xl font-bold text-center mb-2 text-white">
           O que nossos <span className="text-amber-400">irmãos</span> estão dizendo
