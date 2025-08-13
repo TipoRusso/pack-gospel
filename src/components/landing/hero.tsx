@@ -11,8 +11,8 @@ export function Hero() {
             <Image
               src="https://i.imgur.com/svs6Mpq.png"
               alt="Pack Gospel Logo"
-              width={300}
-              height={150}
+              width={450}
+              height={450}
               className="w-48 md:w-64"
               data-ai-hint="logo"
             />
