@@ -30,7 +30,7 @@ export function Plans() {
                 MAIS ESCOLHIDO PELOS FIÉIS
             </div>
             <div>
-              <CardHeader className="bg-amber-400 text-white text-center py-6 rounded-t-lg mt-6">
+              <CardHeader className="bg-gradient-to-br from-amber-500 to-amber-700 text-white text-center py-6 rounded-t-lg mt-6">
                 <CardTitle className="font-black text-3xl">Pack Gospel Premium</CardTitle>
                 <CardDescription className="text-white/90 text-base">Tudo que um Cristão Precisa em Um Só Lugar</CardDescription>
               </CardHeader>
