@@ -13,7 +13,7 @@ export function Hero() {
               alt="Pack Gospel Logo"
               width={450}
               height={450}
-              className="w-48 md:w-64"
+              className="w-auto h-auto max-w-[250px] md:max-w-[350px]"
               data-ai-hint="logo"
             />
           </div>
