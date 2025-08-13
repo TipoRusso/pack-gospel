@@ -36,7 +36,7 @@ export function Plans() {
               </CardHeader>
               <CardContent className="p-6 text-center">
                 <div className="flex justify-center my-4">
-                    <Image src="https://colecaogospel.netlify.app/pack.png" alt="Pack Gospel Premium" width={200} height={200} />
+                    <Image src="https://i.imgur.com/nJM7hhX.png" alt="Pack Gospel Premium" width={200} height={200} />
                 </div>
                 <div className="text-gray-500 line-through">De: R$147,00</div>
                 <div className="text-5xl font-black text-[#1e3a8a] my-2">
