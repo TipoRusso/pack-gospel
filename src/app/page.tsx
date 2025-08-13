@@ -1,7 +1,6 @@
 import { DiscountBanner } from '@/components/landing/discount-banner';
 import { Hero } from '@/components/landing/hero';
 import { FeatureBullets } from '@/components/landing/feature-bullets';
-import { FeatureList } from '@/components/landing/feature-list';
 import { Plans } from '@/components/landing/plans';
 import { Testimonials } from '@/components/landing/testimonials';
 import { Bonuses } from '@/components/landing/bonuses';
@@ -43,7 +42,6 @@ export default function Home() {
           </div>
         </section>
         <Bonuses />
-        <FeatureList />
         <Testimonials />
         <Plans />
         <Guarantee />
