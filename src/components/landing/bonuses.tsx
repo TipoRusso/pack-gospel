@@ -71,11 +71,11 @@ export function Bonuses() {
             ))}
           </div>
 
-          <div className="bg-gray-800 text-white p-6 rounded-lg shadow-lg max-w-lg mx-auto">
+          <div className="bg-[linear-gradient(135deg,_#2e1f59_2%,_#d3a500_100%)] text-white p-6 rounded-lg shadow-lg max-w-lg mx-auto">
             <p className="text-lg font-bold text-amber-400">
               <span className="text-2xl mr-2">🎁</span>ATENÇÃO: Somente esses bônus já valeriam mais de
             </p>
-            <p className="text-4xl font-black text-amber-400 my-2">
+            <p className="text-4xl font-black text-white my-2">
               R$201,00
             </p>
             <div className="bg-red-700 text-white font-bold p-4 rounded-lg my-4 text-xl">
