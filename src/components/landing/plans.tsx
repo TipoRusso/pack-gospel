@@ -52,7 +52,7 @@ export function Plans() {
               </CardContent>
             </div>
             <CardFooter className="p-6 flex-col gap-4">
-              <Button size="lg" className="w-full font-bold text-xl py-8 bg-amber-500 text-white hover:bg-amber-600 transition-all rounded-lg shadow-lg">
+              <Button size="lg" className="w-full font-bold text-xl py-8 bg-amber-500 text-white hover:bg-amber-600 transition-all rounded-lg shadow-lg animate-pulse-glow">
                 Quero Tudo Ilimitado e Vitalício por R$17,90
               </Button>
               <p className='text-xs text-gray-600 text-center'>
