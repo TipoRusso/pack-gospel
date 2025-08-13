@@ -74,6 +74,9 @@ export function Bonuses() {
             <Button size="lg" className="bg-[#ca8a04] hover:bg-amber-600 text-white font-bold py-4 px-8 h-auto rounded-full shadow-lg transition-all animate-pulse-glow">
               🎁 Quero Receber Meus 4 Bônus Espirituais Agora
             </Button>
+            <p className="text-2xl font-bold mt-8 bg-text-gradient-gospel bg-clip-text text-transparent">
+              Veja o que pessoas de todo o Brasil estão dizendo depois de experimentar o pack gospel
+            </p>
           </div>
         </div>
       </div>
