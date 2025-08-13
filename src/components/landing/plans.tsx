@@ -6,12 +6,15 @@ import Image from 'next/image';
 const premiumFeatures = [
     "Tudo do Plano Essencial +",
     "100.000 Músicas Gospel (Arquivo Premium)",
-    "10TB de Arquivos Musicais",
     "5.000 Devocionais e Estudo Bíblico",
-    "PDFs Espirituais",
-    "Área VIP com Atualizações",
-    "Documentários e Filmes Cristãos",
+    "Filmes Cristãos + Documentários",
+    "10TB de Arquivos Musicais",
     "Instrumentais e Playbacks",
+    "Atualizações semanais",
+    "Enciclopédia Cristã",
+    "PDFs Espirituais",
+    "Mapas Mentais",
+    "Orações",
     "Acesso vitalício",
 ];
 
