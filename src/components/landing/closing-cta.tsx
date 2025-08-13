@@ -1,4 +1,5 @@
 import { Button } from '@/components/ui/button';
+import Link from 'next/link';
 
 export function ClosingCta() {
   return (
@@ -25,9 +26,9 @@ export function ClosingCta() {
           <p className="font-bold">© 2025 Pack Gospel - Todos os direitos reservados</p>
           <p className="text-gray-400 mt-2">Este produto é digital e será entregue imediatamente após a confirmação do pagamento.</p>
           <div className="mt-4 flex justify-center gap-4">
-            <a href="#" className="hover:underline">Termos de Uso</a>
-            <a href="#" className="hover:underline">Política de Privacidade</a>
-            <a href="#" className="hover:underline">Contato</a>
+            <Link href="#" className="hover:underline">Termos de Uso</Link>
+            <Link href="#" className="hover:underline">Política de Privacidade</Link>
+            <Link href="/contato" className="hover:underline">Contato</Link>
           </div>
         </div>
       </div>
