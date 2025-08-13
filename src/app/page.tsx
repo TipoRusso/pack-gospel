@@ -2,11 +2,11 @@ import { DiscountBanner } from '@/components/landing/discount-banner';
 import { Hero } from '@/components/landing/hero';
 import { FeatureBullets } from '@/components/landing/feature-bullets';
 import { Plans } from '@/components/landing/plans';
-import { Testimonials } from '@/components/landing/testimonials';
 import { Bonuses } from '@/components/landing/bonuses';
 import { Guarantee } from '@/components/landing/guarantee';
 import { ClosingCta } from '@/components/landing/closing-cta';
 import Image from 'next/image';
+import { FeatureList } from '@/components/landing/feature-list';
 
 export default function Home() {
   return (
@@ -41,8 +41,8 @@ export default function Home() {
             </div>
           </div>
         </section>
+        <FeatureList />
         <Bonuses />
-        <Testimonials />
         <Plans />
         <Guarantee />
         <ClosingCta />
