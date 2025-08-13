@@ -1,25 +1,30 @@
-import { Gift, Music, Repeat, Smartphone } from 'lucide-react';
+import { Button } from '@/components/ui/button';
+import Image from 'next/image';
 
-const bonuses = [
+const sacredBonuses = [
   {
-    icon: <Music className="h-8 w-8 text-amber-500" />,
-    title: "+10.000 músicas gospel em MP3",
-    description: "Adoradores, pentecostal, raiz, louvor, oração, jovens, culto, meditação - todos os estilos para cada momento espiritual.",
+    imgSrc: "https://i.imgur.com/D9xrK5l.png",
+    alt: "Bônus 1",
+    title: "Devocional Diário",
+    description: "Fortaleça sua fé com 365 mensagens bíblicas para todos os dias do ano.",
   },
   {
-    icon: <Smartphone className="h-8 w-8 text-green-500" />,
-    title: "Funciona até sem internet",
-    description: "Ouça no ônibus, no culto, na rua — sem depender de sinal.",
+    imgSrc: "https://i.imgur.com/4dcmNyV.png",
+    alt: "Bônus 2",
+    title: "Bíblia em PDF",
+    description: "Tenha a Palavra de Deus no seu celular — rápida, prática e offline.",
   },
   {
-    icon: <Repeat className="h-8 w-8 text-purple-500" />,
-    title: "Tudo organizado por temas espirituais",
-    description: "Louvores para cada momento da sua vida.",
+    imgSrc: "https://i.imgur.com/r8TUMFi.png",
+    alt: "Bônus 3",
+    title: "Guia de Leitura",
+    description: "Plano de leitura simples e poderoso para mergulhar nas Escrituras.",
   },
   {
-    icon: <Gift className="h-8 w-8 text-yellow-500" />,
-    title: "Bônus espirituais",
-    description: "Receba materiais que fortalecem sua fé todo dia.",
+    imgSrc: "https://i.imgur.com/ayyqBUo.png",
+    alt: "Bônus 4",
+    title: "Wallpapers + Caderno",
+    description: "Leve a fé para sua tela e registre sua caminhada com Deus todos os dias.",
   },
 ];
 
@@ -28,23 +33,48 @@ export function Bonuses() {
   return (
     <section className="py-12 lg:py-20 bg-white text-black">
       <div className="container mx-auto px-4">
-        <h2 className="text-3xl md:text-4xl font-bold text-center mb-12">
-            Dentro do <span className="text-amber-500">Pack Gospel</span> você recebe:
-        </h2>
-        <div className="grid grid-cols-1 md:grid-cols-2 gap-8 max-w-4xl mx-auto">
-          {bonuses.map((bonus) => (
-            <div key={bonus.title} className="bg-gray-50 p-6 rounded-xl shadow-md flex items-start space-x-4">
-              <div className="flex-shrink-0">
-                <div className="bg-white p-3 rounded-full shadow">
-                    {bonus.icon}
+        <div className="max-w-4xl mx-auto">
+          <div className="bg-[#fff8e6] p-6 mb-12 rounded-lg shadow-sm border border-yellow-200">
+            <h2 className="text-2xl md:text-3xl font-bold text-center mb-4">
+              <span className="mr-2">🎁</span>
+              <span className="text-gradient-gospel bg-clip-text text-transparent">
+                BÔNUS SAGRADOS DISPONÍVEIS POR TEMPO LIMITADO
+              </span>
+            </h2>
+            <p className="text-base md:text-lg text-gray-800 text-center mb-6">
+              4 Presentes Espirituais que vão abençoar sua fé, te guiar na Palavra e fortalecer sua comunhão com Deus.
+            </p>
+          </div>
+
+          <div className="bg-[#ffeded] text-[#cc0000] py-4 px-6 text-center rounded-lg mb-8">
+            <p className="font-bold">
+              🔥 Oferta Exclusiva: Bônus disponíveis só enquanto esta página estiver ativa!
+            </p>
+          </div>
+
+          <div className="grid grid-cols-1 md:grid-cols-2 gap-8">
+            {sacredBonuses.map((bonus) => (
+              <div key={bonus.title} className="flex flex-col items-center">
+                <Image
+                  src={bonus.imgSrc}
+                  alt={bonus.alt}
+                  width={360}
+                  height={240}
+                  className="rounded-lg shadow-lg w-full max-w-[360px] hover:shadow-xl transition-shadow duration-300"
+                />
+                <div className="mt-6 text-center">
+                  <h3 className="font-bold text-lg">{bonus.title}</h3>
+                  <p className="text-gray-600">{bonus.description}</p>
                 </div>
               </div>
-              <div>
-                <h3 className="text-xl font-bold mb-2">{bonus.title}</h3>
-                <p className="text-gray-600">{bonus.description}</p>
-              </div>
-            </div>
-          ))}
+            ))}
+          </div>
+
+          <div className="mt-12 text-center">
+            <Button size="lg" className="bg-yellow-600 hover:bg-yellow-700 text-white font-bold py-4 px-8 h-auto rounded-full shadow-lg inline-block transform hover:scale-105 transition-transform">
+              🎁 Quero Receber Meus 4 Bônus Espirituais Agora
+            </Button>
+          </div>
         </div>
       </div>
     </section>
