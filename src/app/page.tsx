@@ -19,21 +19,23 @@ export default function Home() {
           <div className="container mx-auto px-4">
             <div className="grid md:grid-cols-2 gap-8 md:gap-12 items-center">
               <div className="relative shadow-2xl rounded-xl overflow-hidden">
-                <Image 
-                    src="https://colecaogospel.netlify.app/video.png"
-                    width={600}
-                    height={400}
-                    alt="Gospel choir singing"
-                    className="rounded-xl w-full"
-                    data-ai-hint="gospel choir video"
+                <Image
+                  src="https://colecaogospel.netlify.app/video.png"
+                  width={600}
+                  height={400}
+                  alt="Gospel choir singing"
+                  className="rounded-xl w-full"
+                  data-ai-hint="gospel choir video"
                 />
               </div>
               <div className="text-center md:text-left">
-                <h2 className="text-3xl font-bold mb-4">
+                <h2 className="text-3xl font-bold mb-6 bg-text-gradient-gospel bg-clip-text text-transparent">
                   "Louvores que tocam a alma. Onde estiver, quando quiser."
                 </h2>
                 <p className="text-gray-600 mb-6">
-                  Transforme seus momentos de oração, meditação e adoração com o maior acervo de música gospel do Brasil, sempre à mão no seu celular.
+                  Transforme seus momentos de oração, meditação e adoração com o
+                  maior acervo de música gospel do Brasil, sempre à mão no seu
+                  celular.
                 </p>
                 <FeatureBullets />
               </div>
