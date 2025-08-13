@@ -52,12 +52,9 @@ export function Testimonials() {
     <section className="relative py-12 lg:py-24 text-white overflow-hidden">
       <div className="absolute inset-0 bg-[linear-gradient(135deg,_#2e1f59_2%,_#d3a500_100%)] z-0"></div>
       <div className="container relative z-10 mx-auto px-4">
-        <h2 className="text-3xl md:text-4xl font-bold text-center mb-4 text-black">
-          O que nossos irmãos estão dizendo
+        <h2 className="text-3xl md:text-4xl font-bold text-center mb-12 text-white">
+          Veja o que pessoas de todo o Brasil estão dizendo depois de experimentar o Pack Gospel
         </h2>
-        <p className="text-center text-gray-800 mb-12 max-w-2xl mx-auto">
-          Veja a opinião de quem já garantiu o acesso ao Pack Gospel.
-        </p>
 
         <Carousel
           plugins={[plugin.current]}
@@ -85,8 +82,8 @@ export function Testimonials() {
               </CarouselItem>
             ))}
           </CarouselContent>
-          <CarouselPrevious className="text-black" />
-          <CarouselNext className="text-black" />
+          <CarouselPrevious className="text-white bg-black/50 hover:bg-black/70 border-white" />
+          <CarouselNext className="text-white bg-black/50 hover:bg-black/70 border-white" />
         </Carousel>
       </div>
     </section>
