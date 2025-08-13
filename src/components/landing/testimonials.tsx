@@ -50,7 +50,7 @@ export function Testimonials() {
 
   return (
     <section className="relative py-12 lg:py-24 text-white overflow-hidden">
-      <div className="absolute inset-0 bg-[linear-gradient(135deg,_#ffffff_2%,_#d3a500_100%)] z-0"></div>
+      <div className="absolute inset-0 bg-[linear-gradient(135deg,_#2e1f59_2%,_#d3a500_100%)] z-0"></div>
       <div className="container relative z-10 mx-auto px-4">
         <h2 className="text-3xl md:text-4xl font-bold text-center mb-4 text-black">
           O que nossos irmãos estão dizendo
