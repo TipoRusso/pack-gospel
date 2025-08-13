@@ -8,6 +8,7 @@ import { ClosingCta } from '@/components/landing/closing-cta';
 import Image from 'next/image';
 import { FeatureList } from '@/components/landing/feature-list';
 import { Testimonials } from '@/components/landing/testimonials';
+import { ArrowDownCircle } from 'lucide-react';
 
 export default function Home() {
   return (
@@ -45,6 +46,17 @@ export default function Home() {
         <FeatureList />
         <Bonuses />
         <Testimonials />
+        <section className="py-12 bg-white text-black text-center">
+          <div className="container mx-auto px-4">
+            <ArrowDownCircle className="h-12 w-12 mx-auto text-amber-500 animate-bounce" />
+            <h2 className="text-3xl font-bold mt-4">
+              Essa é sua única chance de ter acesso ao{' '}
+              <span className="bg-text-gradient-gospel bg-clip-text text-transparent">
+                Pack Gospel
+              </span>
+            </h2>
+          </div>
+        </section>
         <Plans />
         <Guarantee />
         <ClosingCta />
