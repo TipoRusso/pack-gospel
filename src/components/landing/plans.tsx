@@ -24,7 +24,7 @@ export function Plans() {
       <div className="container mx-auto px-4">
         <div className="grid grid-cols-1 lg:grid-cols-2 gap-8 justify-center items-stretch max-w-6xl mx-auto">
           
-          <Card className="flex flex-col justify-between border-4 border-[#ca8a04] bg-white p-0 relative rounded-2xl shadow-[0_0_25px_rgba(202,138,4,0.5)]">
+          <Card className="flex flex-col justify-between border-4 border-amber-500 bg-white p-0 relative rounded-2xl shadow-[0_0_25px_rgba(202,138,4,0.3)]">
             <div className="absolute top-0 left-1/2 -translate-x-1/2 -translate-y-1/2 bg-amber-400 text-black font-bold py-2 px-4 rounded-full flex items-center gap-2 text-sm whitespace-nowrap">
                 <Star className="h-4 w-4 text-white fill-white" />
                 MAIS ESCOLHIDO PELOS FIÉIS
@@ -36,7 +36,7 @@ export function Plans() {
               </CardHeader>
               <CardContent className="p-6 text-center">
                 <div className="flex justify-center my-4">
-                    <Image src="https://i.imgur.com/nJM7hhX.png" alt="Pack Gospel Premium" width={200} height={200} />
+                    <Image src="https://i.imgur.com/nJM7hhX.png" alt="Pack Gospel Premium" width={250} height={250} />
                 </div>
                 <div className="text-gray-500 line-through">De: R$147,00</div>
                 <div className="text-5xl font-black text-[#1e3a8a] my-2">
@@ -75,7 +75,7 @@ export function Plans() {
                 <div className="text-4xl font-black text-gray-800 my-8">
                   R$10,00
                 </div>
-                <ul className="space-y-4 text-left text-lg">
+                <ul className="space-y-4 text-left text-base md:text-lg">
                   <li className="flex items-center gap-3"><Check className="h-6 w-6 text-green-500" /><span>+10.000 músicas gospel</span></li>
                   <li className="flex items-center gap-3"><Check className="h-6 w-6 text-green-500" /><span>Acesso por 3 meses</span></li>
                 </ul>
