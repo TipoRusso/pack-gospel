@@ -18,24 +18,24 @@ const testimonials = [
     alt: "Depoimento 1",
   },
   {
-    src: "https://i.imgur.com/bI3Ee2s.jpeg",
+    src: "https://i.imgur.com/PjfdHAw.jpeg",
     alt: "Depoimento 2",
   },
   {
-    src: "https://i.imgur.com/s2gC5wD.jpeg",
+    src: "https://i.imgur.com/OJWHNwG.jpeg",
     alt: "Depoimento 3",
   },
   {
-    src: "https://i.imgur.com/yN1Rz9t.jpeg",
+    src: "https://i.imgur.com/21350BF.png",
     alt: "Depoimento 4",
   },
   {
-    src: "https://i.imgur.com/bTnn5lE.jpeg",
+    src: "https://i.imgur.com/NJHMFD0.png",
     alt: "Depoimento 5",
   },
   {
-    src: "https://i.imgur.com/wqiqRZY.jpeg",
-    alt: "Depoimento 1",
+    src: "https://i.imgur.com/JCSD7Wv.png",
+    alt: "Depoimento 6",
   },
 ];
 
