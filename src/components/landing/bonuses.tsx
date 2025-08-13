@@ -38,13 +38,9 @@ export function Bonuses() {
     <section className="py-12 lg:py-20 bg-white text-black">
       <div className="container mx-auto px-4">
         <div className="max-w-5xl mx-auto text-center">
-          <h2 className="text-3xl md:text-4xl font-bold mb-4">
+          <h2 className="text-3xl md:text-4xl font-bold mb-4 bg-text-gradient-gospel bg-clip-text text-transparent">
             <Gift className="inline-block h-8 w-8 mr-2 text-amber-500" />
-            Isso não é tudo! Separamos{" "}
-            <span className="bg-text-gradient-gospel bg-clip-text text-transparent">
-              4 Bônus Exclusivos
-            </span>{" "}
-            inclusos na Oferta Principal
+            Isso não é tudo! Separamos 4 Bônus Exclusivos inclusos na Oferta Principal
           </h2>
           <p className="text-gray-600 mb-12">
             (vão junto com o Pack Gospel, sem custo extra, ou seja, mais bênçãos para você 🙏)
@@ -72,8 +68,8 @@ export function Bonuses() {
           </div>
 
           <div className="bg-[linear-gradient(135deg,_#2e1f59_2%,_#d3a500_100%)] text-white p-6 rounded-lg shadow-lg max-w-lg mx-auto">
-            <p className="text-lg font-bold text-amber-400">
-              <span className="text-2xl mr-2">🎁</span>ATENÇÃO: Somente esses bônus já valeriam mais de
+            <p className="text-lg font-bold">
+              <span className="text-2xl mr-2">🎁</span><span className="text-amber-400">ATENÇÃO:</span> Somente esses bônus já valeriam mais de
             </p>
             <p className="text-4xl font-black text-white my-2 animate-pulse">
               R$201,00

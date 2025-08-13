@@ -49,11 +49,8 @@ export default function Home() {
         <section className="py-12 bg-white text-black text-center">
           <div className="container mx-auto px-4">
             <ArrowDownCircle className="h-12 w-12 mx-auto text-amber-500 animate-bounce" />
-            <h2 className="text-2xl md:text-3xl font-bold mt-4 px-4">
-              Essa é sua única chance de ter acesso ao{' '}
-              <span className="bg-text-gradient-gospel bg-clip-text text-transparent">
-                Pack Gospel
-              </span>
+            <h2 className="text-2xl md:text-3xl font-bold mt-4 px-4 bg-text-gradient-gospel bg-clip-text text-transparent">
+              Essa é sua única chance de ter acesso ao Pack Gospel
             </h2>
           </div>
         </section>
