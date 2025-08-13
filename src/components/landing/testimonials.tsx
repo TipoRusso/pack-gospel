@@ -57,22 +57,22 @@ export function Testimonials() {
             align: 'start',
             loop: true,
           }}
-          className="w-full max-w-4xl mx-auto"
+          className="w-full max-w-6xl mx-auto"
         >
-          <CarouselContent>
+          <CarouselContent className="-ml-4">
             {testimonialImages.map((testimonial, index) => (
               <CarouselItem
                 key={index}
-                className="md:basis-1/2 lg:basis-1/3"
+                className="pl-4 md:basis-1/2 lg:basis-1/3"
               >
                 <div className="p-1">
-                  <Card className="bg-gray-800/50 border-gray-700">
-                    <CardContent className="flex aspect-square items-center justify-center p-2">
+                  <Card className="bg-white border-gray-200 shadow-md">
+                    <CardContent className="flex aspect-[9/16] items-center justify-center p-2 md:p-4">
                       <Image
                         src={testimonial.src}
                         alt={testimonial.alt}
                         width={400}
-                        height={400}
+                        height={711}
                         className="rounded-lg object-cover w-full h-full"
                         data-ai-hint={testimonial.aiHint}
                       />
@@ -82,8 +82,8 @@ export function Testimonials() {
               </CarouselItem>
             ))}
           </CarouselContent>
-          <CarouselPrevious className="text-white bg-gray-800/50 hover:bg-gray-700/80 border-gray-600" />
-          <CarouselNext className="text-white bg-gray-800/50 hover:bg-gray-700/80 border-gray-600" />
+          <CarouselPrevious className="text-white bg-gray-800/50 hover:bg-gray-700/80 border-gray-600 left-[-50px] md:left-[-60px]" />
+          <CarouselNext className="text-white bg-gray-800/50 hover:bg-gray-700/80 border-gray-600 right-[-50px] md:right-[-60px]" />
         </Carousel>
       </div>
     </section>
