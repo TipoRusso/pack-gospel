@@ -9,6 +9,7 @@ import Image from 'next/image';
 import { FeatureList } from '@/components/landing/feature-list';
 import { Testimonials } from '@/components/landing/testimonials';
 import { ArrowDownCircle } from 'lucide-react';
+import { Faq } from '@/components/landing/faq';
 
 export default function Home() {
   return (
@@ -56,6 +57,7 @@ export default function Home() {
         </section>
         <Plans />
         <Guarantee />
+        <Faq />
         <ClosingCta />
       </main>
     </div>
