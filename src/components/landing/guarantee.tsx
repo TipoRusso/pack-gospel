@@ -11,7 +11,7 @@ export function Guarantee() {
             </div>
           </div>
           <div className="text-center md:text-left max-w-2xl">
-            <h2 className="text-xl md:text-2xl font-bold mb-4 text-gray-800">
+            <h2 className="text-xl md:text-2xl font-bold mb-4 bg-text-gradient-gospel bg-clip-text text-transparent">
               Você Tem 30 Dias Pra Testar — Ou Seu <br /> Dinheiro de Volta, Sem Perguntas
             </h2>
             <p className="text-base text-gray-600 mb-4">
