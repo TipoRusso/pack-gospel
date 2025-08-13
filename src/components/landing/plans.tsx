@@ -39,12 +39,12 @@ export function Plans() {
                     <Image src="https://colecaogospel.netlify.app/pack.png" alt="Pack Gospel Premium" width={200} height={200} />
                 </div>
                 <div className="text-gray-500 line-through">De: R$147,00</div>
-                <div className="text-5xl font-black text-blue-900 my-2">
+                <div className="text-5xl font-black text-[#1e3a8a] my-2">
                     R$27
                 </div>
                 <div className="font-bold text-green-600">Economize R$120,00</div>
 
-                <ul className="space-y-3 mt-8 text-left text-sm md:text-base">
+                <ul className="space-y-3 mt-8 text-left text-base md:text-lg">
                   {premiumFeatures.map((feature, i) => (
                     <li key={i} className="flex items-start gap-3">
                       <Check className="h-5 w-5 text-green-500 mt-1 shrink-0" />
