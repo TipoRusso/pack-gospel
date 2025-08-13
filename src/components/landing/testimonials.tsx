@@ -49,12 +49,13 @@ export function Testimonials() {
   );
 
   return (
-    <section className="py-12 lg:py-24 bg-[linear-gradient(135deg,_#000000,_#4a2c0f)] text-white">
-      <div className="container mx-auto px-4">
-        <h2 className="text-3xl md:text-4xl font-bold text-center mb-4 text-white">
+    <section className="relative py-12 lg:py-24 text-white overflow-hidden">
+      <div className="absolute inset-0 bg-[linear-gradient(135deg,_#ffffff_2%,_#d3a500_100%)] z-0"></div>
+      <div className="container relative z-10 mx-auto px-4">
+        <h2 className="text-3xl md:text-4xl font-bold text-center mb-4 text-black">
           O que nossos irmãos estão dizendo
         </h2>
-        <p className="text-center text-gray-300 mb-12 max-w-2xl mx-auto">
+        <p className="text-center text-gray-800 mb-12 max-w-2xl mx-auto">
           Veja a opinião de quem já garantiu o acesso ao Pack Gospel.
         </p>
 
