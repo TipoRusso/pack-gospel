@@ -17,7 +17,7 @@ const faqItems = [
   },
   {
     question: "Em quanto tempo vou receber o material?",
-    answer: "A liberação é imediata após a confirmação do pagamento. Se pagar com PIX ou cartão de crédito, você recebe em menos de 1 minuto. Pagamentos por boleto podem levar até 48 horas para compensar.",
+    answer: "A liberação é imediata após a confirmação do pagamento. Se pagar com PIX ou cartão de crédito, você recebe em menos de 1 minuto.",
   },
   {
     question: "Por quanto tempo terei acesso aos materiais?",
