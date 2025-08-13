@@ -37,10 +37,10 @@ export function Faq() {
           <Accordion type="single" collapsible className="w-full">
             {faqItems.map((item, index) => (
               <AccordionItem key={index} value={`item-${index + 1}`}>
-                <AccordionTrigger className="text-left font-bold text-lg hover:no-underline">
+                <AccordionTrigger className="text-center font-bold text-lg hover:no-underline justify-center">
                   {item.question}
                 </AccordionTrigger>
-                <AccordionContent className="text-gray-600 text-base">
+                <AccordionContent className="text-gray-600 text-base text-center">
                   {item.answer}
                 </AccordionContent>
               </AccordionItem>
