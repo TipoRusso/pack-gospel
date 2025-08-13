@@ -35,11 +35,11 @@ export function Plans() {
                 <div className="flex justify-center my-4">
                     <Image src="https://colecaogospel.netlify.app/pack.png" alt="Pack Gospel Premium" width={200} height={200} />
                 </div>
-                <div className="text-gray-500 line-through">De: R$97,00</div>
+                <div className="text-gray-500 line-through">De: R$147,00</div>
                 <div className="text-5xl font-black text-blue-800 my-2">
-                    R$17,90
+                    R$27
                 </div>
-                <div className="font-bold text-green-600">Economize R$79,10</div>
+                <div className="font-bold text-green-600">Economize R$120,00</div>
 
                 <ul className="space-y-3 mt-8 text-left">
                   {premiumFeatures.map((feature, i) => (
@@ -53,7 +53,7 @@ export function Plans() {
             </div>
             <CardFooter className="p-6 flex-col gap-4">
               <Button size="lg" className="w-full font-bold text-xl py-8 bg-amber-500 text-white hover:bg-amber-600 transition-all rounded-lg shadow-lg animate-pulse-glow">
-                Quero Tudo Ilimitado e Vitalício por R$17,90
+                Quero Tudo Ilimitado e Vitalício por R$27
               </Button>
               <p className='text-xs text-gray-600 text-center'>
                 <Check className='inline-block h-4 w-4 mr-1 text-green-600' />
