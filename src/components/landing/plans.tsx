@@ -1,92 +1,89 @@
 import { Button } from '@/components/ui/button';
 import { Card, CardContent, CardDescription, CardFooter, CardHeader, CardTitle } from '@/components/ui/card';
-import { Check } from 'lucide-react';
+import { Check, Star } from 'lucide-react';
+import Image from 'next/image';
 
 const premiumFeatures = [
-    "+10.000 músicas gospel",
+    "Tudo do Plano Essencial +",
     "100.000 Músicas Gospel (Arquivo Premium)",
-    "5.000 Devocionais e Estudo Bíblico",
-    "Filmes Cristãos + Documentários",
     "10TB de Arquivos Musicais",
-    "Instrumentais e Playbacks",
-    "Atualizações semanais",
-    "Enciclopédia Cristã",
+    "5.000 Devocionais e Estudo Bíblico",
     "PDFs Espirituais",
-    "Mapas Mentais",
-    "Orações",
-    "Acesso VITALÍCIO",
+    "Área VIP com Atualizações",
+    "Documentários e Filmes Cristãos",
+    "Instrumentais e Playbacks",
+    "Acesso vitalício",
 ];
 
 export function Plans() {
   return (
-    <section className="py-12 lg:py-24 bg-white text-black">
+    <section className="py-12 lg:py-24 bg-gray-100 text-black">
       <div className="container mx-auto px-4">
-        <h2 className="text-3xl md:text-4xl font-bold text-center mb-4">
-          Escolha o plano perfeito para você
-        </h2>
-        <p className="text-center text-gray-600 mb-12 max-w-2xl mx-auto">
-            Aproveite a oferta especial e garanta seu acesso vitalício ao maior acervo gospel do país com um pagamento único.
-        </p>
-        <div className="grid grid-cols-1 lg:grid-cols-2 gap-8 justify-center items-start max-w-4xl mx-auto">
+        <div className="grid grid-cols-1 lg:grid-cols-2 gap-8 justify-center items-stretch max-w-6xl mx-auto">
           
-          <Card className="shadow-lg flex flex-col justify-between bg-gray-100 border-gray-200">
-            <div>
-              <CardHeader>
-                <CardTitle className="font-bold text-2xl">Plano 1</CardTitle>
-                <div className="text-4xl font-black text-amber-500">
-                  R$10
-                </div>
-                <CardDescription>Pagamento único</CardDescription>
-              </CardHeader>
-              <CardContent>
-                <ul className="space-y-2">
-                  <li className="flex items-center gap-2"><Check className="h-5 w-5 text-green-500" /><span>+10.000 Músicas Gospel</span></li>
-                  <li className="flex items-center gap-2"><Check className="h-5 w-5 text-green-500" /><span>Acesso por 3 meses</span></li>
-                </ul>
-              </CardContent>
+          <Card className="shadow-lg flex flex-col justify-between border-4 border-amber-400 bg-white p-0 relative rounded-2xl">
+            <div className="absolute top-0 left-1/2 -translate-x-1/2 -translate-y-1/2 bg-amber-400 text-black font-bold py-2 px-4 rounded-full flex items-center gap-2 text-sm">
+                <Star className="h-4 w-4 text-white fill-white" />
+                MAIS ESCOLHIDO PELOS FIÉIS
             </div>
-            <CardFooter className="mt-4">
-              <Button size="lg" className="w-full font-bold text-lg py-7 bg-[#ca8a04] text-white hover:bg-amber-600 transition-all animate-pulse-glow">
-                Quero o Plano 1
-              </Button>
-            </CardFooter>
-          </Card>
+            <div>
+              <CardHeader className="bg-amber-400 text-white text-center py-6 rounded-t-lg">
+                <CardTitle className="font-black text-3xl">Pack Gospel Premium</CardTitle>
+                <CardDescription className="text-white/90 text-base">Tudo que um Cristão Precisa em Um Só Lugar</CardDescription>
+              </CardHeader>
+              <CardContent className="p-6 text-center">
+                <div className="flex justify-center my-4">
+                    <Image src="https://colecaogospel.netlify.app/pack.png" alt="Pack Gospel Premium" width={200} height={200} />
+                </div>
+                <div className="text-gray-500 line-through">De: R$97,00</div>
+                <div className="text-5xl font-black text-blue-800 my-2">
+                    R$17,90
+                </div>
+                <div className="font-bold text-green-600">Economize R$79,10</div>
 
-          <Card className="shadow-2xl border-2 border-amber-400 flex flex-col justify-between relative overflow-hidden bg-gray-100">
-            <div className="absolute top-0 -right-1 w-full text-center" aria-hidden="true">
-                <div className="bg-amber-400 text-black font-bold py-2 shadow-lg">
-                    O MAIS VENDIDO
-                </div>
-            </div>
-            <div>
-              <CardHeader className="pt-16">
-                <CardTitle className="font-bold text-3xl">Pack Gospel Vitalício</CardTitle>
-                <div className="flex items-baseline gap-2">
-                  <span className="text-2xl font-bold text-gray-500 line-through">De R$97,00</span>
-                </div>
-                <div className="text-5xl font-black text-amber-500">
-                    Por apenas R$27,00
-                </div>
-                <CardDescription>Pagamento único, acesso para sempre.</CardDescription>
-              </CardHeader>
-              <CardContent>
-                <ul className="space-y-3">
+                <ul className="space-y-3 mt-8 text-left">
                   {premiumFeatures.map((feature, i) => (
                     <li key={i} className="flex items-start gap-3">
                       <Check className="h-5 w-5 text-green-500 mt-1 shrink-0" />
-                      <span className={feature.includes("VITALÍCIO") ? 'font-bold text-amber-500' : ''}>{feature}</span>
+                      <span className={feature.includes("Tudo do Plano Essencial +") ? 'font-bold' : ''}>{feature}</span>
                     </li>
                   ))}
                 </ul>
               </CardContent>
             </div>
-            <CardFooter className="mt-4">
-              <Button size="lg" className="w-full font-bold text-lg py-7 bg-[#ca8a04] text-white hover:bg-amber-600 shadow-lg transition-all animate-pulse-glow">
-                Quero Acesso Vitalício
+            <CardFooter className="p-6 flex-col gap-4">
+              <Button size="lg" className="w-full font-bold text-xl py-8 bg-amber-500 text-white hover:bg-amber-600 transition-all rounded-lg shadow-lg">
+                Quero Tudo Ilimitado e Vitalício por R$17,90
               </Button>
+              <p className='text-xs text-gray-600 text-center'>
+                <Check className='inline-block h-4 w-4 mr-1 text-green-600' />
+                Mais de 72% dos fiéis escolhem essa experiência completa — pelo acesso vitalício, conteúdo exclusivo e liberdade total de louvor.
+              </p>
             </CardFooter>
           </Card>
 
+          <Card className="shadow-lg flex flex-col justify-between bg-white border border-gray-200 p-0 rounded-2xl">
+            <div>
+              <CardHeader className="bg-gray-700 text-white text-center py-6 rounded-t-lg">
+                <CardTitle className="font-bold text-2xl">Plano Essencial</CardTitle>
+                <CardDescription className='text-gray-300'>Acesso inicial ao acervo</CardDescription>
+              </CardHeader>
+              <CardContent className='p-8 text-center'>
+                <div className="text-4xl font-black text-gray-800 my-8">
+                  R$10,00
+                </div>
+                <ul className="space-y-4 text-left text-lg">
+                  <li className="flex items-center gap-3"><Check className="h-6 w-6 text-green-500" /><span>+10.000 músicas gospel</span></li>
+                  <li className="flex items-center gap-3"><Check className="h-6 w-6 text-green-500" /><span>Acesso por 3 meses</span></li>
+                </ul>
+              </CardContent>
+            </div>
+            <CardFooter className="p-6">
+              <Button size="lg" className="w-full font-bold text-lg py-7 bg-gray-600 text-white hover:bg-gray-700 transition-all rounded-lg shadow-lg">
+                Quero Testar com Acesso de 3 Meses
+              </Button>
+            </CardFooter>
+          </Card>
         </div>
       </div>
     </section>
