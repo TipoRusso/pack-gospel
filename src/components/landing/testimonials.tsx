@@ -37,6 +37,10 @@ const testimonials = [
     src: "https://i.imgur.com/JCSD7Wv.png",
     alt: "Depoimento 6",
   },
+  {
+    src: "https://i.imgur.com/RXRFScJ.png",
+    alt: "Depoimento 7",
+  },
 ];
 
 export function Testimonials() {
