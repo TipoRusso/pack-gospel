@@ -24,7 +24,7 @@ const sacredBonuses = [
     price: "R$27,00",
   },
   {
-    imgSrc: "https://i.imgur.com/ayyqBUo.png",
+    imgSrc: "https://i.imgur.com/qLPUFHA.png",
     alt: "Bônus 4",
     title: "Wallpapers + Caderno",
     description: "Leve a fé para sua tela e registre sua caminhada com Deus todos os dias.",
