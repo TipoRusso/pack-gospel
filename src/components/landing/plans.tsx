@@ -46,7 +46,7 @@ export function Plans() {
               </CardContent>
             </div>
             <CardFooter className="mt-4">
-              <Button size="lg" className="w-full font-bold text-lg py-7 bg-gradient-to-b from-amber-400 to-amber-600 text-black hover:from-amber-500 hover:to-amber-700">
+              <Button size="lg" className="w-full font-bold text-lg py-7 bg-amber-500 text-white hover:bg-amber-600 transition-all animate-pulse-glow">
                 Quero o Plano 1
               </Button>
             </CardFooter>
@@ -81,7 +81,7 @@ export function Plans() {
               </CardContent>
             </div>
             <CardFooter className="mt-4">
-              <Button size="lg" className="w-full font-bold text-lg py-7 bg-gradient-to-b from-amber-400 to-amber-600 text-black hover:from-amber-500 hover:to-amber-700 shadow-[0_8px_30px_hsl(var(--primary)/0.5)] hover:shadow-xl transition-all transform hover:scale-105">
+              <Button size="lg" className="w-full font-bold text-lg py-7 bg-amber-500 text-white hover:bg-amber-600 shadow-lg transition-all animate-pulse-glow">
                 Quero Acesso Vitalício
               </Button>
             </CardFooter>

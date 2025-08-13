@@ -10,7 +10,7 @@ export function ClosingCta() {
         <p className="text-gray-300 mb-8">Clique no botão abaixo para garantir seu acesso com desconto:</p>
         <Button 
           size="lg" 
-          className="w-full sm:w-auto font-bold text-lg py-8 px-10 bg-gradient-to-b from-amber-400 to-amber-600 text-black hover:from-amber-500 hover:to-amber-700 shadow-[0_8px_30px_hsl(var(--primary)/0.4)] hover:shadow-xl transition-all transform hover:scale-105"
+          className="w-full sm:w-auto font-bold text-lg py-8 px-10 bg-amber-500 text-white hover:bg-amber-600 shadow-lg transition-all animate-pulse-glow"
         >
           Quero meu Pack Gospel agora
         </Button>

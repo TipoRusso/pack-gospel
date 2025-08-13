@@ -71,7 +71,7 @@ export function Bonuses() {
           </div>
 
           <div className="mt-12 text-center">
-            <Button size="lg" className="bg-yellow-600 hover:bg-yellow-700 text-white font-bold py-4 px-8 h-auto rounded-full shadow-lg inline-block transform hover:scale-105 transition-transform">
+            <Button size="lg" className="bg-amber-500 hover:bg-amber-600 text-white font-bold py-4 px-8 h-auto rounded-full shadow-lg transition-all animate-pulse-glow">
               🎁 Quero Receber Meus 4 Bônus Espirituais Agora
             </Button>
           </div>
