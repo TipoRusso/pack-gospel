@@ -17,7 +17,7 @@ export default {
     },
     extend: {
       backgroundImage: {
-        'gradient-gospel': 'linear-gradient(135deg, #000000, #4a2c0f)',
+        'gradient-gospel': 'linear-gradient(135deg, #2e1f59 0%, #d4a500 100%)',
         'text-gradient-gospel': 'linear-gradient(to right, #4a2c0f, #d4af37)',
       },
       fontFamily: {
