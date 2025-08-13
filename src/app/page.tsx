@@ -21,12 +21,12 @@ export default function Home() {
             <div className="grid md:grid-cols-2 gap-8 md:gap-12 items-center">
               <div className="relative shadow-2xl rounded-xl overflow-hidden">
                 <Image
-                  src="https://colecaogospel.netlify.app/video.png"
+                  src="https://i.imgur.com/qLPUFHA.png"
                   width={600}
                   height={400}
-                  alt="Gospel choir singing"
+                  alt="Pack Gospel"
                   className="rounded-xl w-full"
-                  data-ai-hint="gospel choir video"
+                  data-ai-hint="product shot"
                 />
               </div>
               <div className="text-center md:text-left">
