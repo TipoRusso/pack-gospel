@@ -1,5 +1,4 @@
-import { Button } from '@/components/ui/button';
-import { ArrowDownCircle } from 'lucide-react';
+import { ArrowDownCircle, Gift } from 'lucide-react';
 import Image from 'next/image';
 
 const sacredBonuses = [
@@ -34,59 +33,54 @@ export function Bonuses() {
   return (
     <section className="py-12 lg:py-20 bg-white text-black">
       <div className="container mx-auto px-4">
-        <div className="max-w-4xl mx-auto">
-          <div className="bg-[#fff8e6] p-6 mb-12 rounded-lg shadow-sm border border-yellow-200">
-            <h2 className="text-2xl md:text-3xl font-bold text-center mb-4">
-              <span className="mr-2">🎁</span>
-              <span className="bg-text-gradient-gospel bg-clip-text text-transparent">
-                BÔNUS SAGRADOS DISPONÍVEIS POR TEMPO LIMITADO
-              </span>
-            </h2>
-            <p className="text-base md:text-lg text-gray-800 text-center mb-6">
-              4 Presentes Espirituais que vão abençoar sua fé, te guiar na Palavra e fortalecer sua comunhão com Deus.
-            </p>
-          </div>
+        <div className="max-w-5xl mx-auto text-center">
+          <h2 className="text-3xl md:text-4xl font-bold mb-4">
+            <Gift className="inline-block h-8 w-8 mr-2 text-amber-500" />
+            Isso não é tudo! Separamos{" "}
+            <span className="bg-text-gradient-gospel bg-clip-text text-transparent">
+              4 Bônus Exclusivos
+            </span>{" "}
+            inclusos na Oferta Principal
+          </h2>
+          <p className="text-gray-600 mb-12">
+            (vão junto com o Pack Gospel, sem custo extra, ou seja, mais bênçãos para você 🙏)
+          </p>
 
-          <div className="bg-[#ffeded] text-[#cc0000] py-4 px-6 text-center rounded-lg mb-8">
-            <p className="font-bold text-sm md:text-base">
-              🔥 Oferta Exclusiva: Bônus disponíveis só enquanto esta página estiver ativa!
-            </p>
-          </div>
-
-          <div className="grid grid-cols-1 md:grid-cols-2 gap-8">
+          <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-8 mb-12">
             {sacredBonuses.map((bonus) => (
-              <div key={bonus.title} className="flex flex-col items-center">
-                <Image
-                  src={bonus.imgSrc}
-                  alt={bonus.alt}
-                  width={360}
-                  height={240}
-                  className="rounded-lg shadow-lg w-full max-w-[360px] hover:shadow-xl transition-shadow duration-300"
-                />
-                <div className="mt-6 text-center">
-                  <h3 className="font-bold text-lg">{bonus.title}</h3>
-                  <p className="text-gray-600">{bonus.description}</p>
+              <div key={bonus.title} className="bg-gray-50 border border-gray-200 rounded-2xl p-6 flex flex-col items-center text-center shadow-lg hover:shadow-2xl transition-shadow duration-300 h-full">
+                <div className="mb-4">
+                  <Image
+                    src={bonus.imgSrc}
+                    alt={bonus.alt}
+                    width={200}
+                    height={133}
+                    className="rounded-lg w-full max-w-[200px]"
+                  />
                 </div>
+                <h3 className="font-bold text-lg mb-2 text-gray-800">{bonus.title}</h3>
+                <p className="text-gray-600 text-sm flex-grow">{bonus.description}</p>
               </div>
             ))}
           </div>
 
-          <div className="mt-12 text-center">
-            <div className="bg-gray-800 text-white p-6 rounded-lg shadow-lg max-w-lg mx-auto">
-              <p className="text-lg font-bold text-amber-400">
-                <span className="text-2xl mr-2">🎁</span>ATENÇÃO: Somente esses bônus já valeriam mais de
-              </p>
-              <p className="text-4xl font-black text-amber-400 my-2">
-                R$201,00
-              </p>
-              <div className="bg-red-700 text-white font-bold p-4 rounded-lg my-4 text-xl">
-                <span className="mr-2">🔥</span>MAS HOJE VOCÊ LEVA TUDO GRÁTIS!<span className="ml-2">🔥</span>
-              </div>
-              <p className="text-base text-gray-300">
-                Com o Pack Gospel - <span className="font-bold text-red-500">SEM CUSTO EXTRA!</span>
-              </p>
+          <div className="bg-gray-800 text-white p-6 rounded-lg shadow-lg max-w-lg mx-auto">
+            <p className="text-lg font-bold text-amber-400">
+              <span className="text-2xl mr-2">🎁</span>ATENÇÃO: Somente esses bônus já valeriam mais de
+            </p>
+            <p className="text-4xl font-black text-amber-400 my-2">
+              R$201,00
+            </p>
+            <div className="bg-red-700 text-white font-bold p-4 rounded-lg my-4 text-xl">
+              <span className="mr-2">🔥</span>MAS HOJE VOCÊ LEVA TUDO GRÁTIS!<span className="ml-2">🔥</span>
             </div>
-            <p className="text-xl md:text-2xl font-bold mt-8 bg-text-gradient-gospel bg-clip-text text-transparent px-4">
+            <p className="text-base text-gray-300">
+              Com o Pack Gospel - <span className="font-bold text-red-500">SEM CUSTO EXTRA!</span>
+            </p>
+          </div>
+          
+          <div className="mt-12 text-center">
+            <p className="text-xl md:text-2xl font-bold bg-text-gradient-gospel bg-clip-text text-transparent px-4">
               Veja o que pessoas de todo o Brasil estão dizendo depois de experimentar o pack gospel
             </p>
             <ArrowDownCircle className="h-12 w-12 mx-auto mt-4 text-amber-500 animate-bounce" />
