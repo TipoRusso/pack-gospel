@@ -4,7 +4,7 @@ import Image from 'next/image';
 export function Hero() {
   return (
     <section className="relative w-full pt-20 pb-24 md:pt-28 md:pb-32 lg:pt-32 lg:pb-40 text-white overflow-hidden">
-       <div className="absolute inset-0 bg-[linear-gradient(135deg,_#2e1f59_10%,_#d4a500_100%)] z-0">
+       <div className="absolute inset-0 bg-[linear-gradient(135deg,_#2e1f59_2%,_#d4a500_100%)] z-0">
         <div className="absolute inset-0 bg-black/30"></div>
       </div>
       <div className="container relative z-10 px-4 md:px-6">
