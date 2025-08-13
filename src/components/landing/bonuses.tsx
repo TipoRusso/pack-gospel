@@ -1,4 +1,5 @@
 import { Button } from '@/components/ui/button';
+import { ArrowDownCircle } from 'lucide-react';
 import Image from 'next/image';
 
 const sacredBonuses = [
@@ -77,6 +78,7 @@ export function Bonuses() {
             <p className="text-2xl font-bold mt-8 bg-text-gradient-gospel bg-clip-text text-transparent">
               Veja o que pessoas de todo o Brasil estão dizendo depois de experimentar o pack gospel
             </p>
+            <ArrowDownCircle className="h-12 w-12 mx-auto mt-4 text-amber-500 animate-bounce" />
           </div>
         </div>
       </div>
