@@ -1,5 +1,4 @@
 import { Button } from '@/components/ui/button';
-import { Headphones, Lock } from 'lucide-react';
 
 export function ClosingCta() {
   return (
@@ -17,19 +16,6 @@ export function ClosingCta() {
           >
             Quero meu Pack Gospel agora
           </Button>
-          <div className="mt-8 inline-block bg-white/90 text-blue-900 rounded-lg p-4 shadow-md">
-            <div className="flex items-center justify-center gap-4">
-              <div className="flex items-center gap-2">
-                <Lock className="h-5 w-5" />
-                <span className="font-semibold">Compra 100% segura</span>
-              </div>
-              <span className="text-gray-400">|</span>
-              <div className="flex items-center gap-2">
-                <Headphones className="h-5 w-5" />
-                <span className="font-semibold">Suporte dedicado</span>
-              </div>
-            </div>
-          </div>
         </div>
       </section>
       <div className="bg-[#1e293b] text-white py-8">
