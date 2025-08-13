@@ -72,9 +72,20 @@ export function Bonuses() {
           </div>
 
           <div className="mt-12 text-center">
-            <Button size="lg" className="bg-[#ca8a04] hover:bg-amber-600 text-white font-bold py-4 px-6 md:px-8 h-auto rounded-full shadow-lg transition-all animate-pulse-glow text-base md:text-lg">
-              🎁 Quero Receber Meus 4 Bônus Espirituais Agora
-            </Button>
+            <div className="bg-gray-800 text-white p-6 rounded-lg shadow-lg max-w-lg mx-auto">
+              <p className="text-lg font-bold text-amber-400">
+                <span className="text-2xl mr-2">🎁</span>ATENÇÃO: Somente esses bônus já valeriam mais de
+              </p>
+              <p className="text-4xl font-black text-amber-400 my-2">
+                R$201,00
+              </p>
+              <div className="bg-red-700 text-white font-bold p-4 rounded-lg my-4 text-xl">
+                <span className="mr-2">🔥</span>MAS HOJE VOCÊ LEVA TUDO GRÁTIS!<span className="ml-2">🔥</span>
+              </div>
+              <p className="text-base text-gray-300">
+                Com o Pack Gospel - <span className="font-bold text-red-500">SEM CUSTO EXTRA!</span>
+              </p>
+            </div>
             <p className="text-xl md:text-2xl font-bold mt-8 bg-text-gradient-gospel bg-clip-text text-transparent px-4">
               Veja o que pessoas de todo o Brasil estão dizendo depois de experimentar o pack gospel
             </p>
