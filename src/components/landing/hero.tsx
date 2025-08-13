@@ -22,10 +22,10 @@ export function Hero() {
               Escolha seu plano e desbloqueie agora mesmo.
             </p>
           </div>
-          <div className="flex flex-col gap-2 min-[400px]:flex-row">
+          <div className="w-full max-w-md">
             <Button 
               size="lg" 
-              className="w-full min-[400px]:w-auto font-bold text-lg py-8 px-10 bg-gradient-to-b from-amber-400 to-amber-600 text-black hover:from-amber-500 hover:to-amber-700 shadow-[0_8px_30px_hsl(var(--primary)/0.4)] hover:shadow-xl transition-all transform hover:scale-105"
+              className="w-full font-bold text-lg py-8 px-10 bg-white text-black hover:bg-gray-200 shadow-lg transition-all transform hover:scale-105 animate-pulse-glow"
             >
               <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" className="mr-2 h-6 w-6"><path d="M9 18V5l12-2v13"></path><circle cx="6" cy="18" r="3"></circle><circle cx="18" cy="16" r="3"></circle></svg>
               Quero Ouvir Agora a Partir de R$10
