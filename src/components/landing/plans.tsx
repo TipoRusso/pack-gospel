@@ -44,7 +44,7 @@ export function Plans() {
                 </div>
                 <div className="font-bold text-green-600">Economize R$120,00</div>
 
-                <ul className="space-y-3 mt-8 text-left text-base md:text-lg">
+                <ul className="space-y-3 mt-8 text-left text-sm md:text-base">
                   {premiumFeatures.map((feature, i) => (
                     <li key={i} className="flex items-start gap-3">
                       <Check className="h-5 w-5 text-green-500 mt-1 shrink-0" />
@@ -55,9 +55,11 @@ export function Plans() {
               </CardContent>
             </div>
             <CardFooter className="p-6 flex-col gap-4">
-              <Button size="lg" className="w-full font-bold text-base md:text-xl py-6 md:py-8 bg-[#ca8a04] text-white hover:bg-amber-600 transition-all rounded-lg shadow-lg animate-pulse-glow">
-                Quero Tudo Ilimitado e Vitalício por R$27
-              </Button>
+              <a href="https://pay.cakto.com.br/acrpt6c_517870" className="w-full">
+                <Button size="lg" className="w-full font-bold text-base md:text-xl py-6 md:py-8 bg-[#ca8a04] text-white hover:bg-amber-600 transition-all rounded-lg shadow-lg animate-pulse-glow">
+                  Quero Tudo Ilimitado e Vitalício por R$27
+                </Button>
+              </a>
               <p className='text-xs text-gray-600 text-center'>
                 <Check className='inline-block h-4 w-4 mr-1 text-green-600' />
                 Mais de 72% dos fiéis escolhem essa experiência completa — pelo acesso vitalício, conteúdo exclusivo e liberdade total de louvor.
@@ -75,16 +77,18 @@ export function Plans() {
                 <div className="text-4xl font-black text-gray-800 my-8">
                   R$10,00
                 </div>
-                <ul className="space-y-4 text-left text-base md:text-lg">
+                <ul className="space-y-4 text-left text-sm md:text-base">
                   <li className="flex items-center gap-3"><Check className="h-6 w-6 text-green-500" /><span>+10.000 músicas gospel</span></li>
                   <li className="flex items-center gap-3"><Check className="h-6 w-6 text-green-500" /><span>Acesso por 3 meses</span></li>
                 </ul>
               </CardContent>
             </div>
             <CardFooter className="p-6">
-              <Button size="lg" className="w-full font-bold text-base md:text-lg py-7 bg-gray-600 text-white hover:bg-gray-700 transition-all rounded-lg shadow-lg">
-                Quero Testar com Acesso de 3 Meses
-              </Button>
+              <a href="https://pay.cakto.com.br/46wez86_517849" className="w-full">
+                <Button size="lg" className="w-full font-bold text-base md:text-lg py-7 bg-gray-600 text-white hover:bg-gray-700 transition-all rounded-lg shadow-lg">
+                  Quero Testar com Acesso de 3 Meses
+                </Button>
+              </a>
             </CardFooter>
           </Card>
         </div>
