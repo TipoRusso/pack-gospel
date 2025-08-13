@@ -78,7 +78,7 @@ export function Bonuses() {
               <span className="mr-2">🔥</span>MAS HOJE VOCÊ LEVA TUDO GRÁTIS!<span className="ml-2">🔥</span>
             </div>
             <p className="text-base text-gray-300">
-              Com o Pack Gospel - <span className="font-bold text-amber-400">SEM CUSTO EXTRA!</span>
+              <span className="text-white">Com o Pack Gospel -</span> <span className="font-bold text-amber-400">SEM CUSTO EXTRA!</span>
             </p>
           </div>
           
