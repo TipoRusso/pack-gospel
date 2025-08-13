@@ -30,7 +30,7 @@ export function Plans() {
                 MAIS ESCOLHIDO PELOS FIÉIS
             </div>
             <div>
-              <CardHeader className="bg-[#ca8a04] text-white text-center py-6 rounded-t-lg mt-6">
+              <CardHeader className="bg-[linear-gradient(135deg,_#d4a500,_#ca8a04)] text-white text-center py-6 rounded-t-lg mt-6">
                 <CardTitle className="font-black text-3xl">Pack Gospel Premium</CardTitle>
                 <CardDescription className="text-white/90 text-base">Tudo que um Cristão Precisa em Um Só Lugar</CardDescription>
               </CardHeader>
@@ -39,7 +39,7 @@ export function Plans() {
                     <Image src="https://colecaogospel.netlify.app/pack.png" alt="Pack Gospel Premium" width={200} height={200} />
                 </div>
                 <div className="text-gray-500 line-through">De: R$147,00</div>
-                <div className="text-5xl font-black text-blue-800 my-2">
+                <div className="text-5xl font-black text-blue-900 my-2">
                     R$27
                 </div>
                 <div className="font-bold text-green-600">Economize R$120,00</div>
