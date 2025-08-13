@@ -25,12 +25,12 @@ export function Plans() {
         <div className="grid grid-cols-1 lg:grid-cols-2 gap-8 justify-center items-stretch max-w-6xl mx-auto">
           
           <Card className="shadow-lg flex flex-col justify-between border-4 border-amber-400 bg-white p-0 relative rounded-2xl">
-            <div className="absolute top-0 left-1/2 -translate-x-1/2 -translate-y-1/2 bg-amber-400 text-black font-bold py-2 px-4 rounded-full flex items-center gap-2 text-sm">
+            <div className="absolute top-0 left-1/2 -translate-x-1/2 -translate-y-1/2 bg-amber-400 text-black font-bold py-2 px-4 rounded-full flex items-center gap-2 text-sm whitespace-nowrap">
                 <Star className="h-4 w-4 text-white fill-white" />
                 MAIS ESCOLHIDO PELOS FIÉIS
             </div>
             <div>
-              <CardHeader className="bg-amber-400 text-white text-center py-6 rounded-t-lg">
+              <CardHeader className="bg-amber-400 text-white text-center py-6 rounded-t-lg mt-6">
                 <CardTitle className="font-black text-3xl">Pack Gospel Premium</CardTitle>
                 <CardDescription className="text-white/90 text-base">Tudo que um Cristão Precisa em Um Só Lugar</CardDescription>
               </CardHeader>
@@ -44,7 +44,7 @@ export function Plans() {
                 </div>
                 <div className="font-bold text-green-600">Economize R$120,00</div>
 
-                <ul className="space-y-3 mt-8 text-left">
+                <ul className="space-y-3 mt-8 text-left text-sm md:text-base">
                   {premiumFeatures.map((feature, i) => (
                     <li key={i} className="flex items-start gap-3">
                       <Check className="h-5 w-5 text-green-500 mt-1 shrink-0" />
@@ -55,7 +55,7 @@ export function Plans() {
               </CardContent>
             </div>
             <CardFooter className="p-6 flex-col gap-4">
-              <Button size="lg" className="w-full font-bold text-xl py-8 bg-[#ca8a04] text-white hover:bg-amber-600 transition-all rounded-lg shadow-lg animate-pulse-glow">
+              <Button size="lg" className="w-full font-bold text-base md:text-xl py-6 md:py-8 bg-[#ca8a04] text-white hover:bg-amber-600 transition-all rounded-lg shadow-lg animate-pulse-glow">
                 Quero Tudo Ilimitado e Vitalício por R$27
               </Button>
               <p className='text-xs text-gray-600 text-center'>
@@ -82,7 +82,7 @@ export function Plans() {
               </CardContent>
             </div>
             <CardFooter className="p-6">
-              <Button size="lg" className="w-full font-bold text-lg py-7 bg-gray-600 text-white hover:bg-gray-700 transition-all rounded-lg shadow-lg">
+              <Button size="lg" className="w-full font-bold text-base md:text-lg py-7 bg-gray-600 text-white hover:bg-gray-700 transition-all rounded-lg shadow-lg">
                 Quero Testar com Acesso de 3 Meses
               </Button>
             </CardFooter>

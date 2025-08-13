@@ -49,7 +49,7 @@ export function Testimonials() {
   );
 
   return (
-    <section className="relative py-12 lg:py-16 text-white overflow-hidden">
+    <section className="relative py-8 lg:py-16 text-white overflow-hidden">
       <div className="absolute inset-0 bg-[linear-gradient(135deg,_#2e1f59_2%,_#d3a500_100%)] z-0"></div>
       <div className="container relative z-10 mx-auto px-4">
         <Carousel
@@ -65,7 +65,7 @@ export function Testimonials() {
             {testimonials.map((testimonial, index) => (
               <CarouselItem key={index} className="md:basis-1/2 lg:basis-1/3">
                 <div className="p-1">
-                   <div className="bg-white p-4 rounded-xl shadow-md">
+                   <div className="bg-white p-2 rounded-xl shadow-md">
                      <Image
                        src={testimonial.src}
                        alt={testimonial.alt}
@@ -78,8 +78,8 @@ export function Testimonials() {
               </CarouselItem>
             ))}
           </CarouselContent>
-          <CarouselPrevious className="text-white bg-black/50 hover:bg-black/70 border-white" />
-          <CarouselNext className="text-white bg-black/50 hover:bg-black/70 border-white" />
+          <CarouselPrevious className="text-white bg-black/50 hover:bg-black/70 border-white hidden md:flex" />
+          <CarouselNext className="text-white bg-black/50 hover:bg-black/70 border-white hidden md:flex" />
         </Carousel>
       </div>
     </section>

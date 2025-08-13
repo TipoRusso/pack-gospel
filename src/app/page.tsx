@@ -12,7 +12,7 @@ import { ArrowDownCircle } from 'lucide-react';
 
 export default function Home() {
   return (
-    <div className="flex flex-col min-h-dvh bg-black text-white">
+    <div className="flex flex-col min-h-dvh bg-black text-white overflow-x-hidden">
       <DiscountBanner />
       <main className="flex-1">
         <Hero />
@@ -49,7 +49,7 @@ export default function Home() {
         <section className="py-12 bg-white text-black text-center">
           <div className="container mx-auto px-4">
             <ArrowDownCircle className="h-12 w-12 mx-auto text-amber-500 animate-bounce" />
-            <h2 className="text-3xl font-bold mt-4">
+            <h2 className="text-2xl md:text-3xl font-bold mt-4 px-4">
               Essa é sua única chance de ter acesso ao{' '}
               <span className="bg-text-gradient-gospel bg-clip-text text-transparent">
                 Pack Gospel

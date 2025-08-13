@@ -48,7 +48,7 @@ export function Bonuses() {
           </div>
 
           <div className="bg-[#ffeded] text-[#cc0000] py-4 px-6 text-center rounded-lg mb-8">
-            <p className="font-bold">
+            <p className="font-bold text-sm md:text-base">
               🔥 Oferta Exclusiva: Bônus disponíveis só enquanto esta página estiver ativa!
             </p>
           </div>
@@ -72,10 +72,10 @@ export function Bonuses() {
           </div>
 
           <div className="mt-12 text-center">
-            <Button size="lg" className="bg-[#ca8a04] hover:bg-amber-600 text-white font-bold py-4 px-8 h-auto rounded-full shadow-lg transition-all animate-pulse-glow">
+            <Button size="lg" className="bg-[#ca8a04] hover:bg-amber-600 text-white font-bold py-4 px-6 md:px-8 h-auto rounded-full shadow-lg transition-all animate-pulse-glow text-base md:text-lg">
               🎁 Quero Receber Meus 4 Bônus Espirituais Agora
             </Button>
-            <p className="text-2xl font-bold mt-8 bg-text-gradient-gospel bg-clip-text text-transparent">
+            <p className="text-xl md:text-2xl font-bold mt-8 bg-text-gradient-gospel bg-clip-text text-transparent px-4">
               Veja o que pessoas de todo o Brasil estão dizendo depois de experimentar o pack gospel
             </p>
             <ArrowDownCircle className="h-12 w-12 mx-auto mt-4 text-amber-500 animate-bounce" />
